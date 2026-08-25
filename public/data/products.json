@@ -3,7 +3,7 @@
     "id": 1,
     "name": "Nike Air Zoom",
     "price": 120,
-    "image": "/src/assets/image/shoppage/shoes1.png",
+    "image": "/assets/image/shoppage/shoes1.png",
     "category": "Shoes",
     "description": "Lightweight running shoe with responsive cushioning."
   },
@@ -11,7 +11,7 @@
     "id": 2,
     "name": "Adidas Ultraboost",
     "price": 180,
-    "image": "/src/assets/image/shoppage/shoes2.png",
+    "image": "/assets/image/shoppage/shoes2.png",
     "category": "Shoes",
     "description": "High-performance running shoes with ultimate comfort."
   },
@@ -19,7 +19,7 @@
     "id": 3,
     "name": "Puma Running Shoes",
     "price": 125,
-    "image": "/src/assets/image/shoppage/shoes3.png",
+    "image": "/assets/image/shoppage/shoes3.png",
     "category": "Shoes",
     "description": "Lightweight shoes with excellent traction and durability."
   },
@@ -27,7 +27,7 @@
     "id": 4,
     "name": "Reebok CrossFit Shoes",
     "price": 110,
-    "image": "/src/assets/image/shoppage/shoes4.png",
+    "image": "/assets/image/shoppage/shoes4.png",
     "category": "Shoes",
     "description": "Stable and durable shoes for intense CrossFit workouts."
   },
@@ -35,7 +35,7 @@
     "id": 5,
     "name": "Under Armour Training Shoes",
     "price": 140,
-    "image": "/src/assets/image/shoppage/shoes5.png",
+    "image": "/assets/image/shoppage/shoes5.png",
     "category": "Shoes",
     "description": "Versatile shoes ideal for gym and outdoor training."
   },
@@ -43,7 +43,7 @@
     "id": 6,
     "name": "Nike Basketball Shoes",
     "price": 150,
-    "image": "/src/assets/image/shoppage/shoes6.png",
+    "image": "/assets/image/shoppage/shoes6.png",
     "category": "Shoes",
     "description": "Shoes designed for agility, grip, and explosive movements."
   },
@@ -51,7 +51,7 @@
     "id": 7,
     "name": "Adidas Soccer Cleats",
     "price": 120,
-    "image": "/src/assets/image/shoppage/shoes7.png",
+    "image": "/assets/image/shoppage/shoes7.png",
     "category": "Shoes",
     "description": "Professional-grade cleats for soccer players."
   },
@@ -59,7 +59,7 @@
     "id": 8,
     "name": "Puma Training Shoes",
     "price": 135,
-    "image": "/src/assets/image/shoppage/shoes8.png",
+    "image": "/assets/image/shoppage/shoes8.png",
     "category": "Shoes",
     "description": "Flexible and breathable shoes for all-day comfort."
   },
@@ -68,7 +68,7 @@
     "id": 9,
     "name": "Nike Hoodie",
     "price": 55,
-    "image": "/src/assets/image/shoppage/shirt1.png",
+    "image": "/assets/image/shoppage/shirt1.png",
     "category": "Clothes",
     "description": "Soft fleece hoodie perfect for training or casual wear."
   },
@@ -76,7 +76,7 @@
     "id": 10,
     "name": "Adidas Track Pants",
     "price": 45,
-    "image": "/src/assets/image/shoppage/shirt2.png",
+    "image": "/assets/image/shoppage/shirt2.png",
     "category": "Clothes",
     "description": "Slim-fit track pants ideal for workouts or everyday use."
   },
@@ -84,7 +84,7 @@
     "id": 11,
     "name": "Puma Sports T-Shirt",
     "price": 30,
-    "image": "/src/assets/image/shoppage/shirt3.png",
+    "image": "/assets/image/shoppage/shirt3.png",
     "category": "Clothes",
     "description": "Breathable t-shirt designed for high performance."
   },
@@ -92,7 +92,7 @@
     "id": 12,
     "name": "Reebok Training Shorts",
     "price": 35,
-    "image": "/src/assets/image/shoppage/shirt4.png",
+    "image": "/assets/image/shoppage/shirt4.png",
     "category": "Clothes",
     "description": "Comfortable shorts for gym and fitness sessions."
   },
@@ -100,7 +100,7 @@
     "id": 13,
     "name": "Arsenal Shirt",
     "price": 25,
-    "image": "/src/assets/image/shoppage/shirt5.png",
+    "image": "/assets/image/shoppage/shirt5.png",
     "category": "Clothes",
     "description": "Lightweight tank top perfect for warm training days."
   },
@@ -108,7 +108,7 @@
     "id": 14,
     "name": "Real Medrid Shirt",
     "price": 60,
-    "image": "/src/assets/image/shoppage/shirt6.png",
+    "image": "/assets/image/shoppage/shirt6.png",
     "category": "Clothes",
     "description": "Classic football jersey with breathable fabric."
   },
@@ -116,7 +116,7 @@
     "id": 15,
     "name": "Chelsea Shirt",
     "price": 50,
-    "image": "/src/assets/image/shoppage/shirt7.png",
+    "image": "/assets/image/shoppage/shirt7.png",
     "category": "Clothes",
     "description": "Warm and stylish hoodie for both workouts and leisure."
   },
@@ -124,7 +124,7 @@
     "id": 16,
     "name": "Manshester City Shirt",
     "price": 40,
-    "image": "/src/assets/image/shoppage/shirt8.png",
+    "image": "/assets/image/shoppage/shirt8.png",
     "category": "Clothes",
     "description": "Comfortable sweatpants with a relaxed fit for all-day comfort."
   },
@@ -134,7 +134,7 @@
     "id": 17,
     "name": "Adidas Match Soccer Ball",
     "price": 45,
-    "image": "/src/assets/image/shoppage/ball1.png",
+    "image": "/assets/image/shoppage/ball1.png",
     "category": "Balls",
     "description": "Durable match-quality soccer ball for training and competition."
   },
@@ -142,7 +142,7 @@
     "id": 18,
     "name": "Nike Flight Football",
     "price": 50,
-    "image": "/src/assets/image/shoppage/ball2.png",
+    "image": "/assets/image/shoppage/ball2.png",
     "category": "Balls",
     "description": "High-quality football with stable flight technology."
   },
@@ -150,7 +150,7 @@
     "id": 19,
     "name": "Puma Training Ball",
     "price": 30,
-    "image": "/src/assets/image/shoppage/ball3.png",
+    "image": "/assets/image/shoppage/ball3.png",
     "category": "Balls",
     "description": "Reliable training ball suitable for all surfaces."
   },
@@ -158,7 +158,7 @@
     "id": 20,
     "name": "Molten Basketball",
     "price": 65,
-    "image": "/src/assets/image/shoppage/ball4.png",
+    "image": "/assets/image/shoppage/ball4.png",
     "category": "Balls",
     "description": "Official size basketball designed for professional play."
   },
@@ -166,7 +166,7 @@
     "id": 21,
     "name": "Spalding NBA Ball",
     "price": 70,
-    "image": "/src/assets/image/shoppage/ball5.png",
+    "image": "/assets/image/shoppage/ball5.png",
     "category": "Balls",
     "description": "Premium composite leather ball for top performance."
   },
@@ -174,7 +174,7 @@
     "id": 22,
     "name": "Wilson Volleyball",
     "price": 40,
-    "image": "/src/assets/image/shoppage/ball6.png",
+    "image": "/assets/image/shoppage/ball6.png",
     "category": "Balls",
     "description": "Soft-touch volleyball perfect for indoor and beach games."
   },
@@ -182,7 +182,7 @@
     "id": 23,
     "name": "Mikasa Beach Volleyball",
     "price": 55,
-    "image": "/src/assets/image/shoppage/ball7.png",
+    "image": "/assets/image/shoppage/ball7.png",
     "category": "Balls",
     "description": "Official beach volleyball with excellent grip and control."
   },
@@ -190,7 +190,7 @@
     "id": 24,
     "name": "Nike Training Ball",
     "price": 35,
-    "image": "/src/assets/image/shoppage/ball8.png",
+    "image": "/assets/image/shoppage/ball8.png",
     "category": "Balls",
     "description": "All-purpose ball great for casual and team practice."
   }

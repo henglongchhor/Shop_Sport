@@ -26,7 +26,7 @@ export default function Navbar() {
           to="/"
           className="flex items-center text-3xl font-extrabold bg-gradient-to-r from-indigo-900 to-blue-800 bg-clip-text text-transparent"
         >
-          <img src="/src/assets/image/homepage/logo.png" alt="Logo" width={60} height={60} />
+          <img src="/assets/image/homepage/logo.png" alt="Logo" width={60} height={60} />
         </Link>
 
         {/* Desktop Menu */}

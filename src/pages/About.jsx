@@ -184,7 +184,7 @@ export default function About() {
       data-aos-delay="400"
     >
       <img
-        src="/src/assets/image/homepage/hero_about.png"
+        src="/assets/image/homepage/hero_about.png"
         alt="About SportShop"
         className="rounded-3xl shadow-2xl w-full max-w-md object-cover transform hover:scale-105 transition-transform duration-700"
       />

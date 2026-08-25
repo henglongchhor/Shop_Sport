@@ -146,7 +146,7 @@ export default function Contact() {
             data-aos-delay="400"
           >
             <img
-              src="/src/assets/image/homepage/hero_contact.png"
+              src="/assets/image/homepage/hero_contact.png"
               alt="Contact SportShozp"
               className="rounded-3xl shadow-2xl w-full max-w-md object-cover transform hover:scale-105 transition-transform duration-700"
             />

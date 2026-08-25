@@ -14,7 +14,7 @@ export default function Shop() {
 
   // Fetch products
   useEffect(() => {
-    fetch('/public/data/products.json')
+    fetch('/data/products.json')
       .then((res) => res.json())
       .then((data) => {
         setProducts(data);
@@ -128,7 +128,7 @@ export default function Shop() {
             data-aos-delay="400"
           >
             <img
-              src="/src/assets/image/homepage/image.png"
+              src="/assets/image/homepage/image.png"
               alt="Sports hero"
               className="rounded-3xl shadow-2xl w-full max-w-md object-cover transform hover:scale-105 transition-transform duration-700"
             />

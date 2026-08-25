@@ -170,7 +170,7 @@ export default function Home() {
             data-aos-delay="400"
           >
             <img
-              src="/src/assets/image/homepage/gettyimages-1454440604-612x612-Picsart-AiImageEnhancer.jpg"
+              src="/assets/image/homepage/gettyimages-1454440604-612x612-Picsart-AiImageEnhancer.jpg"
               alt="Sports hero"
               className="rounded-3xl shadow-2xl w-full max-w-md object-cover transform hover:scale-105 transition-transform duration-700"
             />
@@ -269,7 +269,7 @@ export default function Home() {
   >
     <div className="relative overflow-hidden bg-indigo-50 h-56">
       <img
-        src={`/src/assets/image/homepage/shoes${index + 1}.png`}
+        src={`/assets/image/homepage/shoes${index + 1}.png`}
         alt={product.name}
         className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
       />
@@ -321,7 +321,7 @@ export default function Home() {
   >
     <div className="relative overflow-hidden bg-indigo-50 h-56">
       <img
-        src={`/src/assets/image/homepage/clothes${index + 1}.png`}
+        src={`/assets/image/homepage/clothes${index + 1}.png`}
         alt={product.name}
         className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
       />
@@ -373,7 +373,7 @@ export default function Home() {
   >
     <div className="relative overflow-hidden bg-indigo-50 h-56">
       <img
-        src={`/src/assets/image/homepage/ball${index + 1}.png`}
+        src={`/assets/image/homepage/ball${index + 1}.png`}
         alt={product.name}
         className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
       />
